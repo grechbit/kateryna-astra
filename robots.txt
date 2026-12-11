@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /demo/
 
 Sitemap: https://kateryna-astra.vercel.app/sitemap.xml
