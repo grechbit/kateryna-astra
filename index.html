@@ -5,6 +5,28 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kateryna Astra — сайты, 3D, боты и ИИ-агенты</title>
 <meta name="claude:search" content="Портфолио разработчика, который делает сайты под ключ, 3D-модели товаров, Telegram-ботов и ИИ-агентов. Живые чернила на первом экране размешиваются мышью, закреплённый скролл листает направления с 3D-моделями, которые можно крутить и смотреть сетку через линзу. Пошаговый процесс работы на интерактивном точечном фоне, демо Telegram-бота с описанием возможностей, вопросы, форма заявки и тёмный подвал с контактами. Отдельная страница работ с фильтром и кейсами. Светлый холодный серый, графит и сине-фиолетовый акцент, крупный светлый гротеск заглавными, заголовок с меняющимся словом.">
+<meta name="description" content="Сайты, 3D-модели товаров, Telegram-боты и ИИ-агенты под ключ от одного человека. Kateryna Astra — дизайн и разработка для малого бизнеса. Первая консультация бесплатная.">
+<link rel="canonical" href="https://kateryna-astra.vercel.app/">
+<link rel="alternate" hreflang="ru" href="https://kateryna-astra.vercel.app/?lang=ru">
+<link rel="alternate" hreflang="de" href="https://kateryna-astra.vercel.app/?lang=de">
+<link rel="alternate" hreflang="uk" href="https://kateryna-astra.vercel.app/?lang=uk">
+<link rel="alternate" hreflang="x-default" href="https://kateryna-astra.vercel.app/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#eceef1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kateryna Astra">
+<meta property="og:title" content="Kateryna Astra — сайты, 3D, боты и ИИ-агенты">
+<meta property="og:description" content="Сайты, 3D-модели, Telegram-боты и ИИ-агенты под ключ от одного человека. Первая консультация бесплатная.">
+<meta property="og:url" content="https://kateryna-astra.vercel.app/">
+<meta property="og:image" content="https://kateryna-astra.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Kateryna Astra", "url": "https://kateryna-astra.vercel.app/", "image": "https://kateryna-astra.vercel.app/og.png", "description": "Сайты, 3D-модели товаров, Telegram-боты и ИИ-агенты под ключ от одного человека. Kateryna Astra — дизайн и разработка для малого бизнеса. Первая консультация бесплатная.", "areaServed": ["DE", "UA"], "availableLanguage": ["ru", "de", "uk"], "telephone": "+4917675906606", "email": "oderikgama@gmail.com", "sameAs": ["https://t.me/kkraiva"], "knowsAbout": ["Webdesign", "3D-Modelling", "Telegram-Bots", "KI-Agenten"]}</script>
 <link rel="stylesheet" href="/assets/fonts.css">
 <style>
 /*
@@ -79,6 +101,12 @@ a:hover .roll span{transform:translateY(-50%)}
 .hfoot>*{pointer-events:auto}
 .hfoot .c{font-size:14px;opacity:.8}
 .hfoot .r{justify-self:end}
+.hfoot .cta{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:99px;background:var(--forest);color:var(--stone);transition:background .3s}
+.hfoot .cta:hover{background:var(--teal)}
+.fab{position:fixed;right:16px;bottom:16px;z-index:65;display:none;align-items:center;gap:8px;min-height:52px;padding:0 20px;border-radius:99px;background:#1f8f4e;color:#fff;font-size:14px;font-weight:600;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);transform:translateY(120px);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.fab.on{transform:none}
+@media(max-width:860px){.fab{display:inline-flex}}
+
 @media(max-width:700px){.hfoot{grid-template-columns:1fr auto}.hfoot .c{display:none}}
 
 /* проявляющийся абзац */
@@ -342,7 +370,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--t
   <div class="hfoot">
     <div class="cap">Сайты, 3D, боты и ИИ-агенты<br>под ключ, без пяти подрядчиков</div>
     <div class="c">Ведите мышью, чтобы размешать чернила. Кликните, чтобы капнуть ещё.</div>
-    <a class="cap r" href="#about-intro">Листайте ↓</a>
+    <a class="cap r cta" href="#request">Обсудить проект ↗</a>
   </div>
 </section>
 
@@ -492,6 +520,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--t
   </div>
   <article class="wp-in case" id="wpCase" hidden></article>
 </div>
+<a class="fab" id="fab" href="https://wa.me/4917675906606" target="_blank" rel="noopener">WhatsApp ↗</a>
 <div class="cur" id="cur"><span id="curl"></span></div>
 
 <script src="/assets/lenis.min.js"></script>
