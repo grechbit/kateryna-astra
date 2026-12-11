@@ -119,7 +119,7 @@ if(LANG!=='ru'){const d=U,set=(s,v,i=0)=>{const el=$$(s)[i];if(el&&v!=null)el.in
   set('.foot h2',`<span>${d.footH[0]}</span><span>${d.footH[1]}</span>`);set('.stat b',d.statB);set('.stat small',d.statS);set('.topics>.cap',d.start);
   const om=[0,1,2,3,6];$$('#tp button').forEach((b,i)=>{b.textContent=d.tps[i];b.dataset.s=d.opts[om[i]]});
   set('.ct .cap',d.mail,2);$$('.ct a.go').forEach(a=>a.textContent=d.write);$$('[data-copy]').forEach(b=>b.textContent=d.copy);
-  set('.fb span',d.inkHint,1);set('.fb a',d.up);set('#wpGrid .lbl',d.portf);set('#wpGrid h2',d.worksH);set('#wpGrid .note',d.worksNote);}
+  set('.fb span',d.inkHint,1);set('.fb a[href="#hero"]',d.up);set('#wpGrid .lbl',d.portf);set('#wpGrid h2',d.worksH);set('#wpGrid .note',d.worksNote);}
 $$('.lng button').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.l===LANG);b.addEventListener('click',()=>{const l=b.dataset.l;if(l===LANG)return;
   try{localStorage.setItem('ka-lang',l)}catch(_){}
   try{const u=new URL(location.href);u.searchParams.set('lang',l);location.href=u.href}catch(_){location.reload()}})});

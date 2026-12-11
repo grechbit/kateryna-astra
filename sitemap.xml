@@ -7,4 +7,6 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://kateryna-astra.vercel.app/?lang=de"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://kateryna-astra.vercel.app/?lang=uk"/>
   </url>
+  <url><loc>https://kateryna-astra.vercel.app/impressum</loc></url>
+  <url><loc>https://kateryna-astra.vercel.app/datenschutz</loc></url>
 </urlset>
