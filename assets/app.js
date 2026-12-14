@@ -116,7 +116,7 @@ if(LANG!=='ru'){const d=U,set=(s,v,i=0)=>{const el=$$(s)[i];if(el&&v!=null)el.in
   set('#process .lbl',d.procLbl);set('#process h2',d.procH);set('#process .sub p',d.procP);
   set('#play .lbl',d.playLbl);set('#play h2',d.playH);set('.t-bot .tl span',d.botTag);set('.t-bot .tl span',d.botTap,1);set('.sbar small',d.botOn);set('.t-info>.cap',d.botCan);
   $$('.feat li').forEach((li,i)=>li.lastChild.nodeValue=d.feat[i]);set('.t-info .note',d.featNote);set('.t-info .allw',d.botTalk);
-  set('#about .inner>.lbl',d.aboutLbl);set('.about h2',`<span>${d.aboutH[0]}</span><span>${d.aboutH[1]}</span>`);$$('.about .txt p').forEach((p,i)=>p.textContent=d.aboutP[i]);set('.faq h3',d.faqH);
+  set('#about .inner>.lbl',d.aboutLbl);set('.about h2',`<span>${d.aboutH[0]}</span><span>${d.aboutH[1]}</span>`);$$('.about .txt p').forEach((p,i)=>p.textContent=d.aboutP[i]);set('.faq h3',d.faqH);{const R={de:['Kundenstimmen','„Sehr zufrieden mit der Website für mein Unternehmen! Alles wurde genau nach meinen Wünschen gemacht, sehr praktisch und schön ☺️ Ich empfehle es!“','THE MASSAGE, Lwiw','Projekt ansehen ↗'],uk:['Відгуки клієнтів','','THE MASSAGE, Львів','Дивитися проєкт ↗'],en:['Client reviews','“Very happy with the website for my business! Everything was done exactly as I asked, very convenient and beautiful ☺️ I recommend!”','THE MASSAGE, Lviv','See the project ↗']}[LANG];if(R){set('#revH',R[0]);$('#revTr').textContent=R[1];set('#revWho',R[2]);set('#revLink',R[3])}}
   set('#request .lbl',d.reqLbl);set('#request h2',d.reqH);set('.req>div>p',d.reqP);
   $$('#form label').forEach((l,i)=>l.firstChild.nodeValue=d.labels[i]);$('#f-contact').placeholder=d.phContact;$('#f-msg').placeholder=d.phMsg;
   $$('#f-svc option').forEach((o,i)=>o.textContent=d.opts[i]);
@@ -230,7 +230,7 @@ function renderCase(n){const c=CASES[n-1];if(!c){location.hash='works';return}co
   $('#wpCase').innerHTML=`<div class="cap lbl">${KINDS[c.k]}. ${c.real?c.kind:U.sampleCase}</div><h2 style="margin-top:22px">${c.h}</h2><p class="lead2">${c.c}. ${c.d}</p>
   <div class="big">${c.img?pic(c.img[1],c.h):cover(c.k,c.v,true)}</div>${c.url?`<p style="margin:-12px 0 36px"><a class="btn" href="${c.url}" target="_blank" rel="noopener" style="display:inline-block;padding:14px 26px;border-radius:999px;background:#1b1d22;color:#eceef1;text-decoration:none">${c.open}</a></p>`:''}
   <div class="cols"><div><b>${U.task}</b><p>${c.task}</p></div><div><b>${U.sol}</b><p>${c.sol}</p></div><div><b>${U.res}</b><p>${c.res}</p></div></div>
-  <div class="gal"><div class="cv">${c.img?pic(c.img[0],c.h):cover(c.k,c.v+3)}</div><div class="cv">${c.img?pic(c.img[2],c.h):cover(c.k,c.v+5)}</div></div>
+  ${c.real?`<figure style="margin:56px 0 0;border-left:2px solid currentColor;padding-left:22px"><blockquote lang="uk" style="margin:0;font-size:clamp(20px,2vw,28px);line-height:1.35">«Дуже задоволений розробкою сайту для свого бізнесу! Все зробили під мій запит, дуже зручно і гарно ☺️ Рекомендую!»</blockquote><figcaption style="margin-top:12px;color:var(--mute)">Юрій Пилипчук, THE MASSAGE</figcaption></figure>`:""}<div class="gal"><div class="cv">${c.img?pic(c.img[0],c.h):cover(c.k,c.v+3)}</div><div class="cv">${c.img?pic(c.img[2],c.h):cover(c.k,c.v+5)}</div></div>
   <div class="cap" style="color:var(--mute)">${U.stack}</div><div class="stack">${c.st.map(x=>`<span>${x}</span>`).join('')}</div>
   ${c.real?'':`<p class="note" style="margin-top:28px">${U.sampleNote}</p>`}
   <a class="nxt" href="#case-${nx}"><span class="cap" style="color:var(--mute)">${U.next}</span><b>${CASES[nx-1].h}</b></a>`}
