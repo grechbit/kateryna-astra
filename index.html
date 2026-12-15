@@ -1,541 +1,131 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kateryna Astra — сайты, 3D, боты и ИИ-агенты</title>
-<meta name="claude:search" content="Портфолио разработчика, который делает сайты под ключ, 3D-модели товаров, Telegram-ботов и ИИ-агентов. Живые чернила на первом экране размешиваются мышью, закреплённый скролл листает направления с 3D-моделями, которые можно крутить и смотреть сетку через линзу. Пошаговый процесс работы на интерактивном точечном фоне, демо Telegram-бота с описанием возможностей, вопросы, форма заявки и тёмный подвал с контактами. Отдельная страница работ с фильтром и кейсами. Светлый холодный серый, графит и сине-фиолетовый акцент, крупный светлый гротеск заглавными, заголовок с меняющимся словом.">
-<meta name="description" content="Сайты, 3D-модели товаров, Telegram-боты и ИИ-агенты под ключ от одного человека. Kateryna Astra — дизайн и разработка для малого бизнеса. Первая консультация бесплатная.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kateryna Astra · сайти для малого бізнесу</title>
+<meta name="description" content="Сайти для малого бізнесу: дизайн, тексти, онлайн-запис і запуск на вашому домені. Від 4 500 грн. Тільки листування, відповідаю протягом дня.">
 <link rel="canonical" href="https://kateryna-astra.vercel.app/">
-<link rel="alternate" hreflang="ru" href="https://kateryna-astra.vercel.app/?lang=ru">
-<link rel="alternate" hreflang="de" href="https://kateryna-astra.vercel.app/?lang=de">
-<link rel="alternate" hreflang="uk" href="https://kateryna-astra.vercel.app/?lang=uk">
-<link rel="alternate" hreflang="en" href="https://kateryna-astra.vercel.app/?lang=en">
-<link rel="alternate" hreflang="x-default" href="https://kateryna-astra.vercel.app/">
+<link rel="alternate" hreflang="uk" href="https://kateryna-astra.vercel.app/"><link rel="alternate" hreflang="ru" href="https://kateryna-astra.vercel.app/ru"><link rel="alternate" hreflang="de" href="https://kateryna-astra.vercel.app/de"><link rel="alternate" hreflang="en" href="https://kateryna-astra.vercel.app/en"><link rel="alternate" hreflang="x-default" href="https://kateryna-astra.vercel.app/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#eceef1">
+<meta name="theme-color" content="#1d2025">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kateryna Astra">
-<meta property="og:title" content="Kateryna Astra — сайты, 3D, боты и ИИ-агенты">
-<meta property="og:description" content="Сайты, 3D-модели, Telegram-боты и ИИ-агенты под ключ от одного человека. Первая консультация бесплатная.">
+<meta property="og:title" content="Kateryna Astra · сайти для малого бізнесу">
+<meta property="og:description" content="Сайти для малого бізнесу: дизайн, тексти, онлайн-запис і запуск на вашому домені. Від 4 500 грн. Тільки листування, відповідаю протягом дня.">
 <meta property="og:url" content="https://kateryna-astra.vercel.app/">
-<meta property="og:image" content="https://kateryna-astra.vercel.app/og.png">
+<meta property="og:image" content="https://kateryna-astra.vercel.app/og-uk.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="ru_RU">
-<meta property="og:locale:alternate" content="de_DE">
-<meta property="og:locale:alternate" content="uk_UA">
-<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale" content="uk_UA">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Kateryna Astra", "url": "https://kateryna-astra.vercel.app/", "image": "https://kateryna-astra.vercel.app/og.png", "description": "Сайты, 3D-модели товаров, Telegram-боты и ИИ-агенты под ключ от одного человека. Kateryna Astra — дизайн и разработка для малого бизнеса. Первая консультация бесплатная.", "areaServed": ["DE", "UA"], "availableLanguage": ["ru", "de", "uk"], "telephone": "+4917675906606", "email": "oderikgama@gmail.com", "sameAs": ["https://t.me/kkraiva"], "knowsAbout": ["Webdesign", "3D-Modelling", "Telegram-Bots", "KI-Agenten"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Kateryna Astra", "url": "https://kateryna-astra.vercel.app/", "image": "https://kateryna-astra.vercel.app/og-uk.png", "description": "Сайти для малого бізнесу: дизайн, тексти, онлайн-запис і запуск на вашому домені. Від 4 500 грн. Тільки листування, відповідаю протягом дня.", "priceRange": "від 4 500 грн", "sameAs": ["https://t.me/kkraiva"]}</script>
+<link rel="preload" href="/assets/fonts/onest-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css">
-<style>
-/*
-VOICE: спокойная студия одного мастера: тихо, дорого, уверенно; крупный светлый гротеск заглавными, много воздуха.
-IDEA: чернила в воде: мысль растекается и обретает форму, как проект, который проходит путь от капли идеи до готовой вещи.
-PICTURE: живые чернила на первом экране и в подвале, 3D-изделия в закреплённой витрине, точечное поле под процессом.
-COLOUR and TYPE: светлый холодный серый, графит, сине-фиолетовый акцент и его светлая версия на тёмном. Onest светлым начертанием.
-LAYOUT: по мотивам референса: имя слева сверху, разнесённый заголовок, проявляющийся абзац, закреплённая витрина, бегущая строка, строки-аккордеоны, тёмный подвал.
-*/
-:root{color-scheme:light;
---stone:#eceef1;--stone2:#e0e2e7;--ink:#1b1d22;--mute:#5d616c;--forest:#15171c;
---plum:#34358c;--teal:#5b5bd6;--brass:#8486f5;--sage:#b9bccb;--rose:#9a9cf5;--line:rgba(27,29,34,.16)}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px}
-html:not(.lenis){scroll-behavior:smooth}
-html.lenis,html.lenis body{height:auto}
-body{margin:0;background:var(--stone);color:var(--ink);font:400 16.5px/1.6 Onest,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:95;opacity:.09;mix-blend-mode:multiply;
-background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-h1,h2,h3{margin:0;font-weight:300;line-height:1;text-transform:uppercase;letter-spacing:-.01em}
-p{margin:0 0 1em;max-width:60ch}
-a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--brass);outline-offset:4px}
-.cap{font-size:12.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase}
-.lbl{display:flex;align-items:center;gap:14px}
-.lbl::before{content:"";width:40px;height:1px;background:currentColor}
-.pad{padding-inline:max(4vw,18px)}
-
-/* прелоадер */
-#pre{position:fixed;inset:0;z-index:200;background:var(--stone);display:grid;place-items:center;transition:opacity .7s,visibility .7s}
-#pre.out{opacity:0;visibility:hidden}
-#pre .drop{width:120px;height:110px;background:var(--forest);border-radius:52% 48% 45% 55%/55% 50% 50% 45%;animation:blob 2.4s ease-in-out infinite}
-#pre .num{position:absolute;left:max(4vw,18px);bottom:18px;font-size:clamp(64px,10vw,120px);font-weight:300;line-height:1}
-#pre .cap{position:absolute;right:max(4vw,18px);bottom:34px}
-@keyframes blob{50%{border-radius:45% 55% 52% 48%/48% 45% 55% 52%;transform:scale(1.06) rotate(8deg)}}
-
-/* шапка */
-.head{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;justify-content:space-between;align-items:flex-start;padding:22px max(4vw,18px);color:#eceef1;mix-blend-mode:difference;pointer-events:none}
-.head>*{pointer-events:auto}
-.name{font-size:19px;font-weight:500;line-height:1.15;text-transform:uppercase}
-.nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px)}
-.roll{display:inline-block;overflow:hidden;height:1.25em;line-height:1.25em;vertical-align:top}
-.roll span{display:block;transition:transform .45s cubic-bezier(.7,0,.2,1)}
-.roll span::after{content:attr(data-t);display:block}
-a:hover .roll span{transform:translateY(-50%)}
-.nav a,.nav button{font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;background:none;border:0;padding:6px 0;cursor:pointer;min-height:36px}
-.tog{display:inline-flex;align-items:center;gap:10px}
-.tog i{width:34px;height:18px;border-radius:99px;border:1.5px solid currentColor;position:relative}
-.tog i::after{content:"";position:absolute;top:2px;left:2px;width:11px;height:11px;border-radius:50%;background:currentColor;transition:transform .3s}
-.tog[aria-pressed=true] i::after{transform:translateX(16px)}
-.burger{display:none!important}
-@media(max-width:820px){.nav .nl{display:none}.burger{display:inline-block!important}}
-.menu{position:fixed;inset:0;z-index:70;background:var(--forest);color:var(--stone);display:flex;flex-direction:column;justify-content:center;gap:8px;padding:0 max(4vw,18px);clip-path:circle(0 at calc(100% - 40px) 36px);transition:clip-path .7s cubic-bezier(.7,0,.2,1)}
-.menu.open{clip-path:circle(150% at calc(100% - 40px) 36px)}
-.menu a{font-size:clamp(40px,11vw,72px);font-weight:300;text-transform:uppercase;line-height:1.1}
-.menu button{position:absolute;top:22px;right:max(4vw,18px);background:none;border:0;letter-spacing:.1em;font-size:13px;font-weight:500;min-height:44px;cursor:pointer;text-transform:uppercase}
-
-/* пруд с чернилами */
-.pool{position:relative;height:100svh;min-height:560px;overflow:hidden}
-.pool canvas.ink{position:absolute;inset:0;width:100%;height:100%;display:block;filter:blur(1.5px)}
-.hero h1{position:absolute;left:max(4vw,18px);right:max(4vw,18px);top:52%;transform:translateY(-50%);font-size:clamp(38px,7.6vw,128px);line-height:.95;pointer-events:none}
-.hero h1 .l2{padding-left:9vw}
-.rot{display:inline-block;color:var(--teal);transition:transform .55s cubic-bezier(.7,0,.2,1),opacity .4s}
-.rot.out{transform:translateY(-100%);opacity:0}.rot.pre{transform:translateY(100%);opacity:0;transition:none}
-.hero h1>span{display:block}
-.hero h1>span:last-child{text-align:right}
-.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;font-style:normal;padding-top:.16em;margin-top:-.16em}
-.hero h1 .w b{display:inline-block;font-weight:300;transform:translateY(105%);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
-.ready .hero h1 .w b{transform:none}
-.hfoot{position:absolute;left:max(4vw,18px);right:max(4vw,18px);bottom:22px;display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:end;pointer-events:none}
-.hfoot>*{pointer-events:auto}
-.hfoot .c{font-size:14px;opacity:.8}
-.hfoot .r{justify-self:end}
-.hfoot .cta{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:99px;background:var(--forest);color:var(--stone);transition:background .3s}
-.hfoot .cta:hover{background:var(--teal)}
-.fab{position:fixed;right:16px;bottom:16px;z-index:65;display:none;align-items:center;gap:8px;min-height:52px;padding:0 20px;border-radius:99px;background:#1f8f4e;color:#fff;font-size:14px;font-weight:600;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);transform:translateY(120px);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
-.fab.on{transform:none}
-@media(max-width:860px){.fab{display:inline-flex}}
-
-@media(max-width:700px){.hfoot{grid-template-columns:1fr auto}.hfoot .c{display:none}}
-
-/* проявляющийся абзац */
-.intro{height:220vh;position:relative}
-.intro .st{position:sticky;top:0;height:100svh;display:grid;place-items:center;padding:0 max(6vw,18px)}
-.intro p{max-width:980px;margin:0;text-align:center;text-transform:uppercase;font-size:clamp(24px,3.4vw,48px);font-weight:300;line-height:1.14}
-.intro p span{opacity:.16;transition:opacity .25s}
-.intro p span.on{opacity:1}
-.intro .rule{position:absolute;bottom:18vh;left:50%;width:120px;height:1px;margin-left:-60px;background:var(--ink);transform:scaleX(var(--p,0));transform-origin:left}
-
-/* закреплённая витрина */
-.work{position:relative}
-.work .pin{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);grid-template-rows:auto 1fr auto;gap:0 4vw;padding:96px max(4vw,18px) 26px}
-.work .top{grid-column:1/-1;display:flex;gap:28px;align-items:center}
-.work .txt{align-self:stretch;position:relative;min-height:300px;margin:18px 0}
-.item{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(30px);transition:opacity .6s,transform .8s cubic-bezier(.2,.8,.2,1);pointer-events:none}
-.item.on{opacity:1;transform:none;pointer-events:auto}
-.item h2{font-size:clamp(36px,4.4vw,68px)}
-@media(max-height:860px) and (min-width:861px){.item ul{display:none}.item h2{font-size:clamp(34px,4vw,58px)}}
-.item .tags{margin:20px 0 18px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 18px}
-.item .tags span+span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--brass);margin-right:12px;vertical-align:middle}
-.item p{font-size:clamp(16px,1.35vw,19px);max-width:44ch}
-.item ul{margin:4px 0 0;padding:0;list-style:none;font-size:15px;color:var(--mute);max-width:46ch}
-.item li{padding:7px 0;border-top:1px solid var(--line)}
-.media{align-self:center;position:relative;height:min(64svh,620px);border-radius:6px;overflow:hidden;background:radial-gradient(120% 90% at 30% 20%,#3a3d8f,#1f2140 55%,#15171c);touch-action:pan-y}
-.media canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-#wire{-webkit-mask-image:radial-gradient(circle var(--lr,0px) at var(--lx,50%) var(--ly,50%),#000 97%,transparent 100%);mask-image:radial-gradient(circle var(--lr,0px) at var(--lx,50%) var(--ly,50%),#000 97%,transparent 100%)}
-.media.xray #wire{-webkit-mask-image:none;mask-image:none}
-.lens{position:absolute;width:0;height:0;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);box-shadow:0 0 0 1px rgba(236,238,241,.8);transition:width .3s,height .3s}
-.mctl{position:absolute;left:16px;right:16px;bottom:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;color:var(--stone)}
-.chips,.sw{display:flex;flex-wrap:wrap;gap:6px}
-.chips button{min-height:36px;padding:6px 14px;border-radius:99px;border:1px solid rgba(236,238,241,.45);background:rgba(21,23,28,.35);backdrop-filter:blur(6px);cursor:pointer;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
-.chips button[aria-pressed=true]{background:var(--stone);color:var(--forest)}
-.sw button{width:30px;height:30px;border-radius:50%;border:2px solid rgba(236,238,241,.35);background:var(--c);cursor:pointer}
-.sw button[aria-pressed=true]{border-color:var(--stone)}
-.work .bot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;padding-top:14px}
-.idx{display:flex;gap:4px 22px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
-.idx button{background:none;border:0;padding:4px 0;cursor:pointer;color:var(--mute);font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;min-height:36px}
-.idx button b{font-weight:500;margin-right:8px;font-size:11px}
-.idx button.on{color:var(--ink)}
-.prog{position:absolute;left:0;bottom:0;height:2px;background:var(--brass);width:calc(var(--p,0)*100%)}
-.xbtn{display:none!important}
-@media(pointer:coarse){.xbtn{display:inline-flex!important}.lens{display:none}}
-@media(max-width:860px){
- .work .pin{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr auto;padding-top:80px;gap:10px}
- .work .txt{min-height:0;height:34svh;align-self:stretch}
- .item h2{font-size:clamp(30px,8vw,44px)}.item ul,.item .tags{display:none}.item p{font-size:15px;margin-top:14px}
- .media{height:auto;align-self:stretch}.idx{display:none}}
-
-/* бегущая строка */
-.band{overflow:hidden;border-block:1px solid var(--line);padding:22px 0}
-.band .tr{display:flex;width:max-content;animation:mq 38s linear infinite}
-.band:hover .tr{animation-play-state:paused}
-.band span{font-size:clamp(34px,5vw,72px);font-weight:300;text-transform:uppercase;white-space:nowrap;padding-right:.6em}
-.band span i{display:inline-block;width:.28em;height:.28em;border-radius:50%;background:var(--brass);vertical-align:middle;margin-left:.6em}
-@keyframes mq{to{transform:translateX(-50%)}}
-
-/* процесс */
-.proc{position:relative;padding-block:clamp(80px,10vw,150px);overflow:hidden}
-.proc>canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.proc .inner{position:relative;max-width:1400px;margin:0 auto}
-.proc h2,.sec h2{font-size:clamp(44px,7vw,112px)}
-.proc .sub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 6vw;margin:28px 0 56px;align-items:end}
-.rows{border-top:1px solid var(--line);list-style:none;margin:0;padding:0}
-.row{border-bottom:1px solid var(--line)}
-.row>button{width:100%;display:grid;grid-template-columns:70px minmax(0,1fr) auto 30px;gap:16px;align-items:center;padding:24px 0;background:none;border:0;text-align:left;cursor:pointer}
-.row .n{font-size:13px;font-weight:500;color:var(--mute)}
-.row .h{font-size:clamp(22px,3vw,44px);font-weight:300;text-transform:uppercase;line-height:1.05;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.row>button:hover .h{transform:translateX(14px)}
-.row .t{font-size:13px;color:var(--mute);white-space:nowrap;letter-spacing:.06em;text-transform:uppercase}
-.row .pl{width:22px;height:22px;position:relative;justify-self:end}
-.row .pl::before,.row .pl::after{content:"";position:absolute;left:0;right:0;top:50%;height:1.5px;background:currentColor;transition:transform .4s}
-.row .pl::after{transform:rotate(90deg)}
-.row.open .pl::after{transform:rotate(0)}
-.row .bd{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.2,.8,.2,1)}
-.row.open .bd{grid-template-rows:1fr}
-.row .bd>div{overflow:hidden}
-.row .bx{padding:0 0 30px 86px;display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:18px 28px}
-.row .bx p{color:var(--mute);margin:0}
-.row .bx>div{font-size:15px;border-left:1px solid var(--line);padding-left:16px}
-.row .bx b{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--teal);margin-bottom:6px}
-@media(max-width:860px){.proc .sub{grid-template-columns:minmax(0,1fr)}.row>button{grid-template-columns:38px minmax(0,1fr) 24px}.row .t{display:none}.row .bx{padding-left:0;grid-template-columns:minmax(0,1fr)}}
-
-/* разделы */
-.sec{padding:clamp(80px,10vw,150px) max(4vw,18px)}
-.sec .inner{max-width:1400px;margin:0 auto}
-.play{background:var(--stone2)}
-.tiles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:48px}
-.tile{position:relative;border-radius:6px;overflow:hidden;min-height:560px;display:flex;flex-direction:column}
-.tile .tl{position:absolute;left:20px;top:18px;right:20px;display:flex;justify-content:space-between;align-items:center;gap:10px;z-index:2}
-.t-bot{background:var(--plum);color:var(--stone);align-items:center;justify-content:center;padding:70px 20px 24px}
-.phone{width:min(100%,330px);background:#120d10;border-radius:38px;padding:10px;box-shadow:0 40px 70px -30px rgba(0,0,0,.7)}
-.screen{background:#eceef1;border-radius:29px;height:440px;display:flex;flex-direction:column;overflow:hidden;color:var(--ink)}
-.sbar{padding:12px 16px;display:flex;gap:10px;align-items:center;background:#fff;font-weight:600;font-size:14px}
-.sbar i{width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-style:normal;font-size:13px}
-.sbar small{display:block;font-weight:400;color:var(--mute);font-size:12px}
-.msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:7px}
-.m{max-width:84%;padding:8px 12px;border-radius:14px 14px 14px 4px;background:#fff;font-size:14px;line-height:1.4;animation:pop .35s cubic-bezier(.2,.9,.3,1.3)}
-.m.me{align-self:flex-end;background:#dcdcfb;border-radius:14px 14px 4px 14px}
-.m.typing{color:var(--mute)}
-@keyframes pop{from{transform:scale(.85);opacity:0}}
-.quick{display:flex;flex-wrap:wrap;gap:5px;padding:8px;background:#fff}
-.quick button{flex:1 1 auto;min-height:40px;border-radius:10px;border:0;background:#ecebfb;color:var(--plum);font-weight:600;font-size:13px;cursor:pointer;padding:6px 8px}
-.t-info{justify-content:center;padding:clamp(24px,4vw,56px);border:1px solid var(--line)}
-.feat{list-style:none;margin:22px 0 28px;padding:0}
-.feat li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;padding:18px 0;border-top:1px solid var(--line);font-size:clamp(18px,1.7vw,24px);font-weight:300;line-height:1.25}
-.feat li:last-child{border-bottom:1px solid var(--line)}
-.feat span{font-size:12px;font-weight:500;color:var(--mute);padding-top:6px}
-@media(max-width:860px){.tiles{grid-template-columns:minmax(0,1fr)}.tile{min-height:500px}}
-
-.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 6vw;align-items:end;margin-top:40px}
-.about h2{font-size:clamp(48px,7.4vw,124px);line-height:.92}
-.about h2 span{display:block}
-.about h2 span+span{padding-left:6vw;white-space:nowrap}
-.about .txt p{font-size:17.5px}
-.rev{margin-top:90px;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:28px 6vw}.rev h3{font-size:clamp(28px,3vw,44px)}.rev figure{margin:0;border-top:1px solid var(--line);padding-top:26px}.rev blockquote{margin:0;font-size:clamp(20px,2vw,28px);line-height:1.35}.rev .tr{margin:14px 0 0;color:var(--mute);font-size:16px}.rev .tr:empty{display:none}.rev figcaption{margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;font-size:15px}.rev figcaption span{color:var(--mute)}.rev figcaption a{margin-left:auto;color:inherit}@media(max-width:760px){.rev{grid-template-columns:minmax(0,1fr)}.rev figcaption a{margin-left:0;width:100%}}
-.faq{margin-top:90px;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:28px 6vw}
-.faq h3{font-size:clamp(28px,3vw,44px)}
-.faq details{border-top:1px solid var(--line)}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-size:clamp(17px,1.6vw,21px);position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";position:absolute;right:4px;top:50%;width:16px;height:1.5px;background:currentColor}
-.faq summary::before{content:"";position:absolute;right:11px;top:calc(50% - 7px);width:1.5px;height:16px;background:currentColor;transition:transform .3s}
-.faq details[open] summary::before{transform:scaleY(0)}
-.faq details p{color:var(--mute);padding-bottom:10px}
-@media(max-width:860px){.about,.faq{grid-template-columns:minmax(0,1fr)}.about h2 span+span{padding-left:0}}
-
-.req{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px 6vw;align-items:start}
-.req h2{font-size:clamp(44px,6vw,96px)}
-form{display:grid;gap:22px}
-label{display:grid;gap:4px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--mute)}
-input,select,textarea{font-size:18px;text-transform:none;letter-spacing:0;font-weight:400;color:var(--ink);padding:10px 0;border:0;border-bottom:1px solid rgba(27,29,34,.35);background:transparent;border-radius:0;min-height:48px;width:100%}
-textarea{min-height:96px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--teal);box-shadow:0 1px 0 var(--teal)}
-.send{justify-self:start;display:inline-flex;align-items:center;gap:14px;min-height:56px;padding:0 30px;border-radius:99px;border:0;background:var(--forest);color:var(--stone);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;cursor:pointer;transition:background .3s}
-.send:hover{background:var(--teal)}
-.err{color:#8c2f45;font-size:14px;min-height:1em}
-.done{display:none;border:1px solid var(--line);padding:18px;border-radius:6px}
-.done.show{display:block}
-.done pre{white-space:pre-wrap;font:15px/1.5 Onest,sans-serif;margin:10px 0 14px}
-.done .acts{display:flex;gap:10px;flex-wrap:wrap}
-.ghost{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;border:1px solid currentColor;background:none;cursor:pointer;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
-@media(max-width:860px){.req{grid-template-columns:minmax(0,1fr)}}
-
-/* подвал */
-.foot{background:var(--forest);color:var(--stone)}
-.foot .pool{height:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:110px max(4vw,18px) 22px}
-.foot h2{position:relative;font-size:clamp(54px,12vw,200px);line-height:.88;pointer-events:none}
-.foot h2 span{display:block}.foot h2 span+span{text-align:right}
-.cts{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:40px}
-@media(max-width:1100px){.cts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.lng{display:inline-flex;gap:10px}
-.nav .lng button{opacity:.5;letter-spacing:.06em}
-.nav .lng button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:5px}
-.ct{border-top:1px solid rgba(236,238,241,.25);padding:16px 0}
-.ct .cap{opacity:.65}
-.ct b{display:block;font-size:clamp(17px,1.6vw,22px);font-weight:400;margin:6px 0 10px;overflow-wrap:anywhere}
-.ct button,.ct a.go{background:none;border:0;padding:0;cursor:pointer;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--brass);min-height:32px;display:inline-flex;align-items:center}
-.fb{position:relative;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;opacity:.8;margin-top:36px}
-@media(max-width:760px){.cts{grid-template-columns:minmax(0,1fr)}}
-
-/* обо мне: созвездие */
-#about{position:relative;overflow:hidden}
-#about>canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-#about>.inner{position:relative;z-index:1}
-#ghost{position:absolute;left:0;bottom:.04em;font-size:clamp(140px,30vw,480px);font-weight:300;line-height:1;text-transform:uppercase;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(91,91,214,.22);pointer-events:none;will-change:transform}
-.head{transition:background .4s,padding .3s,color .3s}
-.head.solid{mix-blend-mode:normal;color:var(--ink);background:rgba(236,238,241,.84);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding-block:12px;border-bottom:1px solid var(--line)}
-
-/* подвал: статус и темы */
-.head.solid.dk{background:rgba(21,23,28,.82);color:var(--stone);border-bottom-color:rgba(236,238,241,.12)}
-.mid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px 6vw;align-items:end;margin:48px 0 8px}
-.stat{display:flex;gap:16px;align-items:flex-start}
-.stat b{display:block;font-weight:400;font-size:clamp(20px,2vw,28px);line-height:1.15}
-.stat small{display:block;margin-top:8px;font-size:14px;opacity:.65}
-.dot{flex:none;width:12px;height:12px;border-radius:50%;background:#8486f5;margin-top:10px;box-shadow:0 0 0 0 rgba(132,134,245,.6);animation:ping 2.4s ease-out infinite}
-@keyframes ping{70%{box-shadow:0 0 0 14px rgba(132,134,245,0)}100%{box-shadow:0 0 0 0 rgba(132,134,245,0)}}
-.tp{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.tp button{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid rgba(236,238,241,.3);background:rgba(21,23,28,.35);backdrop-filter:blur(6px);color:var(--stone);cursor:pointer;font-size:15px;transition:background .3s,color .3s,border-color .3s}
-.tp button:hover{background:var(--stone);color:var(--ink);border-color:var(--stone)}
-@media(max-width:860px){.mid{grid-template-columns:minmax(0,1fr)}}
-
-/* страница работ */
-.allw{color:var(--teal)}
-.wp{position:fixed;inset:0;z-index:80;background:var(--stone);overflow-y:auto;overscroll-behavior:contain;animation:wpin .7s cubic-bezier(.7,0,.2,1)}
-.wp[hidden]{display:none}
-@keyframes wpin{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
-.wp-top{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(4vw,18px);background:rgba(236,238,241,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.back{background:none;border:0;cursor:pointer;min-height:44px;padding:0}
-.wp-in{max-width:1400px;margin:0 auto;padding:48px max(4vw,18px) 120px}
-.wp-in[hidden]{display:none}
-.wp h2{font-size:clamp(56px,10vw,170px);margin:22px 0 18px}
-.note{color:var(--mute);font-size:15px;max-width:62ch}
-.flt{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 32px}
-.flt button{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid rgba(27,29,34,.25);background:none;cursor:pointer;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
-.flt button[aria-selected=true]{background:var(--ink);color:var(--stone);border-color:var(--ink)}
-.flt button span{opacity:.55;margin-left:6px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:44px 24px}
-.card{display:block}
-.card.hide{display:none}
-.cv{aspect-ratio:4/3;border-radius:6px;overflow:hidden}
-.cv svg{width:100%;height:100%;display:block;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
-.card:hover .cv svg{transform:scale(1.05)}
-.card .meta{display:flex;justify-content:space-between;gap:10px;margin-top:16px;color:var(--mute)}
-.card h3{font-size:clamp(22px,2vw,30px);margin-top:8px;line-height:1.05}
-.card p{color:var(--mute);margin:8px 0 0;font-size:15px}
-.case h2{font-size:clamp(42px,7vw,112px)}
-.case .lead2{font-size:clamp(17px,1.5vw,20px);max-width:56ch;margin-top:10px}
-.case .big{aspect-ratio:16/8;border-radius:6px;overflow:hidden;margin:40px 0}
-.case .big svg{width:100%;height:100%;display:block}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.cols>div{border-top:1px solid var(--line);padding-top:16px}
-.cols b{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
-.cols p{margin:0;color:var(--mute)}
-.gal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin:48px 0 28px}
-.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.stack span{border:1px solid rgba(27,29,34,.25);border-radius:99px;padding:5px 14px;font-size:13px}
-.nxt{display:block;border-top:1px solid var(--line);padding-top:24px;margin-top:70px}
-.nxt b{display:block;font-weight:300;text-transform:uppercase;font-size:clamp(30px,5vw,72px);line-height:1;margin-top:10px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.nxt:hover b{transform:translateX(14px)}
-@media(max-width:760px){.cols,.gal{grid-template-columns:minmax(0,1fr)}}
-
-/* курсор */
-.cur{position:fixed;left:0;top:0;z-index:150;pointer-events:none;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#eceef1;mix-blend-mode:difference;transition:width .35s cubic-bezier(.2,.8,.2,1),height .35s cubic-bezier(.2,.8,.2,1),margin .35s cubic-bezier(.2,.8,.2,1),background .3s}
-.cur.big{width:64px;height:64px;margin:-32px 0 0 -32px}
-.cur.lab{width:86px;height:86px;margin:-43px 0 0 -43px;mix-blend-mode:normal;background:rgba(236,238,241,.92)}
-.cur span{position:absolute;inset:0;display:grid;place-items:center;font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--forest);opacity:0;transition:opacity .2s}
-.cur.lab span{opacity:1}
-@media(pointer:coarse){.cur{display:none}}
-@media(pointer:fine){body.cc *{cursor:none!important}}
-.rv{opacity:0;transform:translateY(30px);transition:opacity 1s,transform 1.1s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}.hero h1 .w b{transform:none}}
-</style>
+<link rel="stylesheet" href="/assets/site.css?v=8">
+<script src="/assets/site.js?v=8" defer></script>
+<script src="/assets/signal.js?v=8" defer></script>
 </head>
-<body>
-<div id="pre" aria-hidden="true"><div class="drop"></div><div class="num" id="pnum">0</div><div class="cap">Размешиваю чернила</div></div>
-
-<header class="head">
-  <a class="name" href="#hero">Kateryna<br>Astra</a>
-  <nav class="nav" aria-label="Разделы">
-    <a class="nl" href="#work"><span class="roll"><span data-t="Услуги">Услуги</span></span></a>
-    <a class="nl" href="#works"><span class="roll"><span data-t="Работы">Работы</span></span></a>
-    <a class="nl" href="#process"><span class="roll"><span data-t="Процесс">Процесс</span></span></a>
-    <a class="nl" href="#play"><span class="roll"><span data-t="Песочница">Песочница</span></span></a>
-    <a class="nl" href="#contact"><span class="roll"><span data-t="Контакты">Контакты</span></span></a>
-    <button class="tog nl" id="motion" aria-pressed="true" type="button">Движение <i></i></button>
-    <span class="lng" role="group" aria-label="Язык / Sprache / Мова"><button type="button" data-l="ru">RU</button><button type="button" data-l="de">DE</button><button type="button" data-l="uk">UA</button><button type="button" data-l="en">EN</button></span>
-    <button class="burger" id="burger" type="button" aria-expanded="false">Меню</button>
-  </nav>
-</header>
-<div class="menu" id="menu" aria-hidden="true">
-  <button type="button" id="mclose">Закрыть</button>
-  <a href="#work">Услуги</a><a href="#works">Работы</a><a href="#process">Процесс</a><a href="#play">Песочница</a><a href="#contact">Контакты</a>
+<body class="home">
+<a class="skip" href="#main">↓</a>
+<header class="top">
+<div class="wrap top-in">
+<a class="logo" href="/"><svg class="mono" viewBox="0 0 48 32" aria-hidden="true"><path d="M3 3v26M3 18 15 3M8 13l9 16" /><path d="M22 29 31 3l9 26" /><path class="mw" d="M24 21c2-4 4-4 6 0s4 4 6 0 3-3 4-1" /></svg><span>Kateryna Astra</span></a>
+<input type="checkbox" id="mn" class="mn-t" aria-hidden="true" tabindex="-1">
+<label for="mn" class="mn-b">Меню</label>
+<div class="mn">
+<nav class="nav" aria-label="Menu"><a href="/the-massage">Робота</a><a href="/prices">Послуги й ціни</a><a href="/process">Як працюю</a><a href="/about">Про мене</a></nav>
+<nav class="lng" aria-label="Language"><a href="/" hreflang="uk" lang="uk" aria-current="true">UA</a><a href="/ru" hreflang="ru" lang="ru">RU</a><a href="/de" hreflang="de" lang="de">DE</a><a href="/en" hreflang="en" lang="en">EN</a></nav>
 </div>
+<a class="btn btn-s" href="https://t.me/kkraiva" target="_blank" rel="noopener">Написати в Telegram</a>
+</div>
+</header>
 
-<main>
-<section class="pool hero" id="hero">
-  <canvas class="ink" id="ink1" aria-hidden="true"></canvas>
-  <h1 aria-label="Один человек, который создаёт сайты, 3D-модели, ботов и ИИ-агентов"><span aria-hidden="true"><i class="w"><b>Один</b></i> <i class="w"><b>человек,</b></i></span><span aria-hidden="true" class="l2"><i class="w"><b>который</b></i> <i class="w"><b>создаёт</b></i></span><span aria-hidden="true"><i class="w"><b><span class="rot" id="rot">сайты</span></b></i></span></h1>
-  <div class="hfoot">
-    <div class="cap">Сайты, 3D, боты и ИИ-агенты<br>под ключ, без пяти подрядчиков</div>
-    <div class="c">Ведите мышью, чтобы размешать чернила. Кликните, чтобы капнуть ещё.</div>
-    <a class="cap r cta" href="#request">Обсудить проект ↗</a>
-  </div>
+<main id="main">
+<svg class="sig" id="sig" aria-hidden="true"><path class="sig-track"/><path class="sig-line"/><circle class="sig-head" r="5"/></svg>
+<section class="hero dark" id="top">
+<canvas class="fx" id="noise" aria-hidden="true"></canvas>
+<div class="wrap hero-in">
+<h1 class="split"><span class="w"><span style="--i:0">Сайти</span></span> <span class="w"><span style="--i:1">для</span></span> <span class="w"><span style="--i:2">малого</span></span> <span class="w"><span style="--i:3">бізнесу</span></span></h1>
+<p class="lead">У соцмережах і чатах ваш бізнес тоне в шумі. Сайт робить його чітким сигналом, на який приходять клієнти.</p>
+<div class="acts">
+<a class="btn btn-l" href="https://t.me/kkraiva" target="_blank" rel="noopener">Написати в Telegram</a>
+<a class="btn btn-g" href="#work">Як це працює</a>
+</div>
+</div>
 </section>
-
-<section class="intro" id="about-intro">
-  <div class="st">
-    <p id="ip">Я соединяю дизайн, код и 3D в одну вещь. Сайт, который продаёт, модель товара, которую хочется покрутить, и бот с ИИ, который отвечает вашим клиентам, пока вы заняты делом.</p>
-    <span class="rule" id="irule"></span>
-  </div>
+<section class="story dark" id="work">
+<div class="story-pin">
+<div class="wrap story-in">
+<div class="story-txt">
+<p class="kick">Реальний проєкт · THE MASSAGE, Львів</p>
+<h2>Як шум став сигналом</h2>
+<div class="caps"><div class="cap-i" data-i="0"><h3>Було: запис у трьох місцях</h3><p>Instagram, Telegram і Bookon. Клієнт сам шукав ціни, вільного фахівця і куди писати.</p></div><div class="cap-i" data-i="1"><h3>Стало: один сайт</h3><p>Послуги, ціни, дві філії й фахівці на одній сторінці. Одразу видно серйозний центр.</p></div><div class="cap-i" data-i="2"><h3>Запис за кілька натискань</h3><p>Більшість клієнтів приходить із телефона, тож запис зроблено саме для нього: філія, послуга, час.</p></div><div class="cap-i" data-i="3"><h3>Довіра з першого екрана</h3><p>Рейтинг 5.0 і відгуки з Google прямо на сайті.</p></div></div>
+<div class="story-q"><figure class="q">
+<blockquote lang="uk">«Дуже задоволений розробкою сайту для свого бізнесу! Все зробили під мій запит, дуже зручно і гарно ☺️ Рекомендую!»</blockquote>
+<figcaption><b>Юрій Пилипчук</b><span>власник THE MASSAGE</span></figcaption>
+</figure>
+<div class="acts"><a class="btn btn-inv" href="https://themassage.lviv.ua" target="_blank" rel="noopener">Відкрити сайт</a><a class="btn btn-ginv" href="/the-massage">Як це зроблено</a></div></div>
+</div>
+<div class="stage" aria-hidden="true">
+<div class="noise-chips"><span>Instagram</span><span>Telegram</span><span>Bookon</span><span>Direct</span><span>Viber</span></div>
+<div class="layer l-desk shot"><img src="/assets/cases/massage-desk.webp" alt="Головний екран сайту THE MASSAGE на комп’ютері" width="1600" height="1000" loading="lazy" decoding="async"></div>
+<div class="layer l-ph1"><img src="/assets/cases/phone-home.webp" alt="Сайт THE MASSAGE на телефоні" width="360" height="700" loading="lazy" decoding="async"></div>
+<div class="layer l-ph2"><img src="/assets/cases/phone-reviews.webp" alt="Відгуки клієнтів на сайті THE MASSAGE" width="360" height="700" loading="lazy" decoding="async"></div>
+<div class="layer l-rate"><b>5.0</b><span>Google Maps</span></div>
+</div>
+</div>
+</div>
+<span class="node node-mid" data-node aria-hidden="true"></span>
 </section>
-
-<section class="work" id="work">
-  <div class="pin">
-    <div class="top cap"><span class="lbl">Направления</span><span id="cnt">01 / 05</span></div>
-    <div class="txt" id="items"></div>
-    <div class="media" id="media">
-      <canvas id="solid" aria-label="Интерактивная 3D-модель"></canvas>
-      <canvas id="wire" aria-hidden="true"></canvas>
-      <div class="lens" id="lens"></div>
-      <div class="mctl">
-        <div class="chips" id="chips"></div>
-        <div class="sw" id="sw"></div>
-        <button class="ghost xbtn" id="xbtn" type="button" aria-pressed="false">Сетка</button>
-      </div>
-    </div>
-    <div class="bot">
-      <ul class="idx" id="idx"></ul>
-      <span class="cap" style="color:var(--mute)">Тяните модель, чтобы повернуть</span><a class="cap allw" href="#works">Смотреть работы ↗</a>
-    </div>
-    <span class="prog" id="wprog"></span>
-  </div>
+<div class="wv" aria-hidden="true"><canvas class="fx" data-wave data-top="#1d2025" data-bot="#ffffff"></canvas></div>
+<section class="teaser">
+<div class="wrap">
+<span class="node" data-node aria-hidden="true"></span>
+<h2 class="rv">Коротко про головне</h2>
+<div class="tz-grid"><a class="tz tz-a rv" href="/prices"><span class="tz-k">Ціни</span><span class="tz-big">від <span class="cnt" data-n="4500">4 500</span> грн</span><span class="tz-p">Для перших клієнтів 2 500 грн, оплата після запуску.</span><span class="tz-go">Що входить і скільки коштує<svg viewBox="0 0 40 10" aria-hidden="true"><path d="M0 5c5-6 10 6 15 0s10 6 15 0 7-4 10 0"/></svg></span></a><a class="tz tz-b rv" href="/process"><span class="tz-k">Як я працюю</span><span class="tz-big"><span class="cnt" data-n="4">4</span> кроки</span><span class="tz-p">Від першого повідомлення до запуску. Демо безкоштовно.</span><span class="tz-go">Усі кроки й питання<svg viewBox="0 0 40 10" aria-hidden="true"><path d="M0 5c5-6 10 6 15 0s10 6 15 0 7-4 10 0"/></svg></span></a><a class="tz tz-c rv" href="/about"><span class="tz-k">Про мене</span><span class="tz-big">Катерина</span><span class="tz-p">Роблю сайти сама, від дизайну до запуску. Тільки листування.</span><span class="tz-go">Детальніше<svg viewBox="0 0 40 10" aria-hidden="true"><path d="M0 5c5-6 10 6 15 0s10 6 15 0 7-4 10 0"/></svg></span></a></div>
+</div>
 </section>
-
-<div class="band" aria-hidden="true"><div class="tr" id="mq"></div></div>
-
-<section class="proc pad" id="process">
-  <canvas id="dots" aria-hidden="true"></canvas>
-  <div class="inner">
-    <div class="cap lbl rv">Процесс</div>
-    <div class="sub">
-      <h2 class="rv">Как я работаю</h2>
-      <p class="rv" style="font-size:18px">Восемь шагов от первого сообщения до поддержки. В каждом расписано, что делаю я, что нужно от вас и что вы получаете на руки. Нажмите на шаг, чтобы раскрыть его.</p>
-    </div>
-    <ol class="rows" id="rows"></ol>
-  </div>
-</section>
-
-<section class="sec play" id="play">
-  <div class="inner">
-    <div class="cap lbl rv">Песочница</div>
-    <h2 class="rv" style="margin-top:24px">Попробуйте сами</h2>
-    <div class="tiles">
-      <div class="tile t-bot rv">
-        <div class="tl cap"><span>Демо Telegram-бота</span><span>Нажимайте кнопки</span></div>
-        <div class="phone"><div class="screen">
-          <div class="sbar"><i>KA</i><div>Kateryna Astra<small>бот, онлайн</small></div></div>
-          <div class="msgs" id="msgs" aria-live="polite"></div>
-          <div class="quick" id="quick"></div>
-        </div></div>
-      </div>
-      <div class="tile t-info rv">
-        <div class="cap" style="color:var(--mute)">Что умеет такой бот</div>
-        <ol class="feat">
-          <li><span>01</span>Записывает на услуги и принимает заявки круглосуточно</li>
-          <li><span>02</span>Принимает оплату и сам отправляет чек</li>
-          <li><span>03</span>Отвечает на частые вопросы, а сложные передаёт вам</li>
-          <li><span>04</span>Складывает заявки в таблицу или CRM</li>
-        </ol>
-        <p class="note" style="margin:0">Слева живое демо: пройдите сценарий кнопками. Ваш бот будет говорить вашим языком и знать ваши услуги.</p>
-        <a class="cap allw" href="#request" style="margin-top:18px">Обсудить своего бота ↗</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="about">
-  <canvas id="stars" aria-hidden="true"></canvas><div class="ghost" id="ghost" aria-hidden="true">Astra</div>
-  <div class="inner">
-    <div class="cap lbl rv">Обо мне</div>
-    <div class="about">
-      <h2 class="rv"><span>Привет,</span><span>я Катерина</span></h2>
-      <div class="txt rv">
-        <p>Я веду проект сама, от первого сообщения до запуска. Вам не нужно собирать команду из дизайнера, разработчика, 3D-художника и специалиста по ботам и следить, чтобы они понимали друг друга.</p>
-        <p>Мне важно, чтобы вещь была не только красивой, но и работала на бизнес: приводила заявки, экономила время и радовала ваших клиентов. Поэтому я начинаю с вопросов, а не с макетов.</p>
-      </div>
-    </div>
-    <div class="rev" id="reviews">
-      <h3 class="rv" id="revH">Отзывы клиентов</h3>
-      <figure class="rv">
-        <blockquote lang="uk">«Дуже задоволений розробкою сайту для свого бізнесу! Все зробили під мій запит, дуже зручно і гарно ☺️ Рекомендую!»</blockquote>
-        <p class="tr" id="revTr">«Очень доволен разработкой сайта для своего бизнеса! Всё сделали под мой запрос, очень удобно и красиво ☺️ Рекомендую!»</p>
-        <figcaption><b>Юрій Пилипчук</b><span id="revWho">THE MASSAGE, Львов</span><a href="#case-1" id="revLink">Смотреть проект ↗</a></figcaption>
-      </figure>
-    </div>
-    <div class="faq">
-      <h3 class="rv">Частые вопросы</h3>
-      <div id="fq"></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="request" style="padding-top:0">
-  <div class="inner req">
-    <div>
-      <div class="cap lbl rv">Заявка</div>
-      <h2 class="rv" style="margin-top:24px">Расскажите о задаче</h2>
-      <p class="rv" style="margin-top:24px;color:var(--mute)">Отвечаю в течение дня. Первая консультация бесплатная, и после неё вы уже будете понимать сроки и порядок цены.</p>
-    </div>
-    <form id="form" novalidate class="rv">
-      <label>Как вас зовут<input id="f-name" autocomplete="name"></label>
-      <label>Как с вами связаться<input id="f-contact" placeholder="WhatsApp, Telegram или почта"></label>
-      <label>Что нужно сделать
-        <select id="f-svc"><option>Сайт под ключ</option><option>3D-модель товара</option><option>Telegram-бот</option><option>ИИ-агент</option><option>Автоматизация</option><option>Несколько услуг сразу</option><option>Пока не знаю, нужна консультация</option></select></label>
-      <label>О проекте<textarea id="f-msg" placeholder="Что за бизнес, что хотите получить, есть ли сроки и примеры, которые нравятся"></textarea></label>
-      <div class="err" id="err" role="alert"></div>
-      <button class="send" type="submit">Отправить заявку</button>
-      <div class="done" id="done">
-        <span class="cap">Заявка готова</span>
-        <pre id="out"></pre>
-        <p style="color:var(--mute);font-size:14px">Выберите, куда отправить: чат или письмо откроется уже с текстом заявки.</p>
-        <div class="acts"><a class="ghost" id="wa" href="https://wa.me/4917675906606" target="_blank" rel="noopener">Отправить в WhatsApp</a><a class="ghost" id="ml" href="mailto:oderikgama@gmail.com">Отправить на почту</a><button class="ghost" type="button" id="copy">Скопировать</button><a class="ghost" id="tgo" href="https://t.me/kkraiva" target="_blank" rel="noopener">Открыть Telegram</a></div>
-      </div>
-    </form>
-  </div>
+<div class="wv" aria-hidden="true"><canvas class="fx" data-wave data-top="#ffffff" data-bot="#1d2025"></canvas></div>
+<section class="contact dark" id="contact">
+<div class="wrap ct">
+<div class="ct-l">
+<h2>Розкажіть про свій бізнес</h2>
+<p class="status">Вільна для нових проєктів · відповідаю протягом дня</p>
+<p class="ct-p">Напишіть кілька речень: що за бізнес і що потрібно. Я відповім, чи зможу допомогти, і запропоную демо.</p>
+<a class="voice" href="https://t.me/kkraiva" target="_blank" rel="noopener" data-node="edge"><span class="v-play" aria-hidden="true"></span><span class="vb" aria-hidden="true"><i style="--h:6px;--d:0.00s"></i><i style="--h:10px;--d:0.07s"></i><i style="--h:16px;--d:0.14s"></i><i style="--h:9px;--d:0.21s"></i><i style="--h:20px;--d:0.28s"></i><i style="--h:13px;--d:0.35s"></i><i style="--h:24px;--d:0.42s"></i><i style="--h:11px;--d:0.49s"></i><i style="--h:18px;--d:0.56s"></i><i style="--h:8px;--d:0.63s"></i><i style="--h:22px;--d:0.70s"></i><i style="--h:14px;--d:0.77s"></i><i style="--h:9px;--d:0.84s"></i><i style="--h:17px;--d:0.91s"></i><i style="--h:12px;--d:0.98s"></i><i style="--h:7px;--d:1.05s"></i><i style="--h:15px;--d:1.12s"></i><i style="--h:10px;--d:1.19s"></i><i style="--h:6px;--d:1.26s"></i><i style="--h:12px;--d:1.33s"></i></span><span class="v-t">Написати в Telegram</span></a>
+<dl class="direct">
+<div><dt>Telegram</dt><dd><a href="https://t.me/kkraiva" target="_blank" rel="noopener">@kkraiva</a></dd></div>
+<div><dt>WhatsApp</dt><dd><a href="https://wa.me/4917675906606" target="_blank" rel="noopener">+49 176 75906606</a></dd></div>
+<div><dt>Пошта</dt><dd><a href="mailto:oderikgama@gmail.com">oderikgama@gmail.com</a> <button type="button" class="copy" data-copy="oderikgama@gmail.com" data-done="Скопійовано">Скопіювати</button></dd></div>
+</dl>
+</div>
+<form class="form" id="lead" novalidate data-msg="Вітаю! Мене звати {name}. {biz}" data-copied="Скопійовано. Вставте текст у чат Telegram." data-err="Напишіть хоча б кілька слів про бізнес." data-tg="https://t.me/kkraiva" data-wa="https://wa.me/4917675906606">
+<label for="f-name">Як вас звати</label>
+<input id="f-name" name="name" autocomplete="name">
+<label for="f-biz">Ваш бізнес і що потрібно</label>
+<textarea id="f-biz" name="biz" rows="4"></textarea>
+<p class="f-msg" id="f-msg" role="status" aria-live="polite">Текст скопіюється, вам лишиться вставити його в чат.</p>
+<div class="f-act">
+<button type="button" class="btn btn-l" data-send="tg">Надіслати в Telegram</button>
+<button type="button" class="lnk" data-send="wa">або через WhatsApp</button>
+</div>
+</form>
+</div>
 </section>
 </main>
-
-<footer class="foot" id="contact">
-  <div class="pool">
-    <canvas class="ink" id="ink2" aria-hidden="true"></canvas>
-    <h2><span>Давайте</span><span>обсудим</span></h2>
-    <div class="mid">
-      <div class="stat"><span class="dot" aria-hidden="true"></span><div><b>Свободна для новых проектов</b><small>Отвечаю в течение дня. Первая консультация бесплатная</small></div></div>
-      <div class="topics"><span class="cap" style="opacity:.65">С чего начнём?</span>
-        <div class="tp" id="tp"><button type="button" data-s="Сайт под ключ">Нужен сайт</button><button type="button" data-s="3D-модель товара">3D-модель</button><button type="button" data-s="Telegram-бот">Telegram-бот</button><button type="button" data-s="ИИ-агент">ИИ-агент</button><button type="button" data-s="Пока не знаю, нужна консультация">Пока не знаю</button></div>
-      </div>
-    </div>
-    <div>
-      <div class="cts">
-        <div class="ct"><span class="cap">Telegram</span><b>@kkraiva</b><a class="go" href="https://t.me/kkraiva" target="_blank" rel="noopener">Написать ↗</a></div>
-        <div class="ct"><span class="cap">WhatsApp</span><b>+49 176 75906606</b><a class="go" href="https://wa.me/4917675906606" target="_blank" rel="noopener">Написать ↗</a></div>
-        <div class="ct"><span class="cap">Почта</span><b>oderikgama@gmail.com</b><a class="go" href="mailto:oderikgama@gmail.com" style="margin-right:22px">Написать ↗</a><button type="button" data-copy="oderikgama@gmail.com">Скопировать</button></div>
-      </div>
-      <div class="fb"><span>© 2026 Kateryna Astra · <a href="/impressum" style="text-decoration:underline">Impressum</a> · <a href="/datenschutz" style="text-decoration:underline">Datenschutz</a></span><span>Кликните по чернилам, чтобы капнуть ещё</span><a href="#hero">Наверх ↑</a></div>
-    </div>
-  </div>
-</footer>
-<div class="wp" id="wp" hidden data-lenis-prevent>
-  <div class="wp-top"><button class="cap back" id="wpBack" type="button">← На главную</button><span class="cap">Kateryna Astra</span></div>
-  <div class="wp-in" id="wpGrid">
-    <div class="cap lbl">Портфолио</div>
-    <h2>Работы</h2>
-    <p class="note">Первый проект — настоящий сайт, который уже работает. Остальные — примеры того, как может выглядеть работа со мной.</p>
-    <div class="flt" id="flt" role="tablist" aria-label="Фильтр работ"></div>
-    <div class="cards" id="cards"></div>
-  </div>
-  <article class="wp-in case" id="wpCase" hidden></article>
+<footer class="foot">
+<div class="wrap foot-in">
+<span>© 2026 Kateryna Astra · Сайти для малого бізнесу</span>
+<span class="f-nav"><a href="/the-massage">Робота</a> · <a href="/prices">Послуги й ціни</a> · <a href="/process">Як працюю</a> · <a href="/about">Про мене</a></span>
+<span><a href="/impressum">Impressum</a> · <a href="/datenschutz">Datenschutz</a></span>
 </div>
-<a class="fab" id="fab" href="https://wa.me/4917675906606" target="_blank" rel="noopener">WhatsApp ↗</a>
-<div class="cur" id="cur"><span id="curl"></span></div>
+</footer>
+<div class="bar" id="bar" aria-hidden="true">
+<a href="https://t.me/kkraiva" target="_blank" rel="noopener" tabindex="-1">Telegram</a>
+<a href="https://wa.me/4917675906606" target="_blank" rel="noopener" tabindex="-1">WhatsApp</a>
+</div>
 
-<script src="/assets/lenis.min.js"></script>
-<script src="/assets/three.min.js"></script>
-<script src="/assets/app.js"></script>
 </body>
 </html>

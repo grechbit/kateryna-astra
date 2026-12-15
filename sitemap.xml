@@ -1,13 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://kateryna-astra.vercel.app/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://kateryna-astra.vercel.app/?lang=ru"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://kateryna-astra.vercel.app/?lang=de"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://kateryna-astra.vercel.app/?lang=uk"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kateryna-astra.vercel.app/?lang=en"/>
-  </url>
-  <url><loc>https://kateryna-astra.vercel.app/impressum</loc></url>
-  <url><loc>https://kateryna-astra.vercel.app/datenschutz</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://kateryna-astra.vercel.app/</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/ru</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/de</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/en</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/the-massage</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/ru/the-massage</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/de/the-massage</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/en/the-massage</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/impressum</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/datenschutz</loc></url>
+
+<url><loc>https://kateryna-astra.vercel.app/prices</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/process</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/about</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/ru/prices</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/ru/process</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/ru/about</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/de/prices</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/de/process</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/de/about</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/en/prices</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/en/process</loc></url>
+<url><loc>https://kateryna-astra.vercel.app/en/about</loc></url>
 </urlset>
