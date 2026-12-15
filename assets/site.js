@@ -9,11 +9,39 @@
     var map = { ru: '/ru', de: '/de', en: '/en', uk: '/' };
     var here = location.pathname.split('/')[1];
     var cur = ['ru', 'de', 'en'].indexOf(here) >= 0 ? here : 'uk';
+    if (lg && map[lg]) try { localStorage.setItem('ka-lang', lg); } catch (_) {}
     if (lg && map[lg] && lg !== cur) { location.replace(map[lg] + location.hash); return; }
     if (/^#(works|case-\d+)$/.test(location.hash)) {
       var p = cur === 'uk' ? '' : '/' + cur;
       if (location.hash === '#works') location.replace(p + '/#work'); else location.replace(p + '/the-massage');
       return;
+    }
+  } catch (e) {}
+
+  // Язык: запоминаем ручной выбор; при первом заходе берём язык браузера (не из списка — английский)
+  try {
+    var LS = 'ka-lang', seg = location.pathname.split('/')[1];
+    var now = ['ru', 'de', 'en'].indexOf(seg) >= 0 ? seg : 'uk';
+    d.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('.lng a[hreflang]');
+      if (a) try { localStorage.setItem(LS, a.getAttribute('hreflang')); } catch (_) {}
+    });
+    var saved = null; try { saved = localStorage.getItem(LS); } catch (_) {}
+    var bot = /bot|crawl|spider|slurp|lighthouse|facebookexternalhit|telegram|whatsapp|viber/i.test(navigator.userAgent);
+    var fromSite = d.referrer && d.referrer.indexOf(location.origin) === 0;
+    if (!saved && !bot && !fromSite) {
+      var want = 'en', ls = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+      for (var i = 0; i < ls.length; i++) {
+        var c = String(ls[i]).toLowerCase().slice(0, 2);
+        if (c === 'uk' || c === 'ru' || c === 'de' || c === 'en') { want = c; break; }
+      }
+      try { localStorage.setItem(LS, want); } catch (_) {}
+      if (want !== now) {
+        var rest = now === 'uk' ? location.pathname : location.pathname.replace(/^\/(ru|de|en)/, '');
+        if (rest === '' ) rest = '/';
+        var legal = /^\/(impressum|datenschutz|404)/.test(rest);
+        if (!legal) { location.replace((want === 'uk' ? '' : '/' + want) + (rest === '/' && want !== 'uk' ? '' : rest) + location.hash); return; }
+      }
     }
   } catch (e) {}
 
