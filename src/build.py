@@ -4,6 +4,7 @@
 import html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from i18n import T, TG, WA, MAIL, SITE, CASE_URL
+DEMO_URL = "https://grechbit-quarter-flowers-demo.vercel.app"
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["uk", "ru", "de", "en"]
@@ -330,7 +331,13 @@ def p_case(l):
 <ul class="tags rv">{st}</ul>
 </div>
 </section>
-{wave('#ffffff', '#1d2025')}{contact(l, t)}"""
+{wave('#ffffff', '#1d2025')}<section class="cs-cn dark">
+<div class="wrap cn">
+<div class="cn-t rv"><span class="node" data-node aria-hidden="true"></span><p class="kick">{e(t['cn_lbl'])}</p><h2>{e(t['cn_h'])}</h2><p>{e(t['cn_p'])}</p><div class="acts"><a class="btn btn-inv" href="{DEMO_URL}" target="_blank" rel="noopener">{e(t['cn_open'])}</a></div></div>
+<div class="cn-i rv"><div class="shot">{img('/assets/cases/quarter-desk.webp', t['alt_qd'], 1600, 1000)}</div><div class="cn-ph">{img('/assets/cases/quarter-phone.webp', t['alt_qp'], 360, 700)}</div></div>
+</div>
+</section>
+{wave('#1d2025', '#ffffff')}{contact(l, t)}"""
     return page(l, t, "the-massage", t["cs_title"], t["cs_c"], "case", main)
 
 def write(rel, s):
